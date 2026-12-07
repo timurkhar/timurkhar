@@ -1,54 +1,93 @@
 <img src="./banner.svg" alt="Timur Khar — Product Engineer / AI &amp; Data Systems" width="100%">
 
-## Обо мне
+**Product Engineer · Full-Stack · AI & Data Systems · Web3**  
+Самостоятельная разработка продуктов с 2020 года · Открыт к сотрудничеству
 
-Разрабатываю цифровые продукты на пересечении программной инженерии, искусственного интеллекта, обработки данных, блокчейн-технологий и продуктового дизайна.
+## 01 | Обо мне
 
-С 2020 года занимаюсь самостоятельной разработкой собственных проектов полного цикла: исследую идеи, проектирую архитектуру, реализую бизнес-логику и интеграции, создаю пользовательские интерфейсы и готовлю продукты к запуску.
+Разрабатываю цифровые продукты на пересечении программной инженерии, искусственного интеллекта, данных, блокчейн-технологий и продуктового дизайна.
 
-Особенно интересны интеллектуальные системы, аналитические платформы и задачи, в которых сложные технологии и разрозненные данные нужно превратить в удобный работающий продукт.
+С 2020 года работаю над собственными проектами полного цикла: от идеи, архитектуры и пользовательских сценариев до реализации, интеграций, развёртывания на VPS и сопровождения. Мне особенно интересны задачи, где нужно объединить сложные технологии и разрозненные данные в удобный работающий продукт.
 
-## 01 / Направления разработки
+## 02 | Основные направления
 
 | Направление | Практический опыт и интересы |
 | :--- | :--- |
-| **Blockchain & Web3** | Solana, Ethereum, BNB Smart Chain, смарт-контракты, алгоритмические торговые боты, платформы запуска токенов, NFT и utility-продукты |
-| **AI Systems** | ИИ-агенты, графы памяти, управление контекстом, генеративные продукты |
-| **Data & Analytics** | Сбор, парсинг, обработка и визуализация данных; мониторинг событий |
-| **Product Engineering** | Веб-приложения, API-интеграции, MVP, SaaS и автоматизация |
-| **Product Design** | UI/UX, пользовательские сценарии, аналитические интерфейсы |
+| **Blockchain & Web3** | Solana, Ethereum, BNB Smart Chain; смарт-контракты, торговые боты, платформы запуска токенов, NFT и utility-продукты |
+| **AI Systems** | ИИ-агенты, графы памяти, управление контекстом, генеративные AI-продукты |
+| **Data & Analytics** | Сбор, парсинг, обработка и визуализация данных; мониторинг событий, интеграции с социальными сетями |
+| **Product Engineering** | Full-stack веб-приложения, API, MVP, SaaS, автоматизация, UI/UX |
+| **DevOps & Infrastructure** | VPS, Linux, контейнеризация, CI/CD, приватные Git-сервисы, развёртывание и оптимизация приложений |
 
-## 02 / Избранные направления проектов
+## 03 | Избранные разработки
 
-Публичные инженерные кейсы на основе собственных разработок готовятся к публикации.
+| # | Проект | Инженерный фокус |
+| :--- | :--- | :--- |
+| 01 | **Solana Data Intelligence** | Транзакционные данные, парсинг, обработка событий, аналитика |
+| 02 | **Solana Algorithmic Trading Systems** | Алгоритмические торговые боты и автоматизация операций |
+| 03 | **Solana Token Launch Platform** | Платформы для запуска токенов, лаунчпады (launchpads) |
+| 04 | **AI Agent & Memory Architecture** | ИИ-агенты, графы памяти и контекст |
+| 05 | **Social Intelligence** | Сбор и анализ данных социальных сетей, интеграции |
+| 06 | **Generative AI Studio** | SaaS для генерации изображений и видео, продуктовый интерфейс |
+| 07 | **Smart Contract & Web3 Engineering** | Ethereum, BNB Smart Chain, смарт-контракты, NFT и utility-продукты |
 
-| Кейс | Фокус |
-| :--- | :--- |
-| **Solana Data Intelligence** | Работа с блокчейн-транзакциями, обработка и анализ данных |
-| **Solana Algorithmic Trading Systems** | Алгоритмические торговые боты и автоматизация торговых операций |
-| **Solana Token Launch Platform** | Разработка платформ для запуска токенов и продуктовых интерфейсов |
-| **AI Agent & Memory Architecture** | Агентные системы и графы памяти |
-| **Social Intelligence** | Сбор и обработка информации из социальных сетей |
-| **Generative AI Studio** | SaaS для генерации изображений и видео |
-| **Smart Contract & Web3 Engineering** | Ethereum, BNB Smart Chain, смарт-контракты, NFT и utility-продукты |
+## 04 | Технологический стек
 
-В каждом кейсе планирую раскрыть постановку задачи, архитектуру, свой вклад и фактически реализованный функционал. Демонстрационные версии будут обозначены отдельно; конфиденциальные данные и закрытые компоненты не публикуются.
+Технологии и инструменты, с которыми работал в собственных проектах.
 
-## 03 / Подход к разработке
+**Languages & Runtime**
 
-**Исследование → архитектура → реализация → интерфейс → проверка результата.**
+<p><img src="./assets/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48"> <img src="./assets/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48"> <img src="./assets/nodedotjs.svg" alt="Node.js" title="Node.js" width="48" height="48"> <img src="./assets/python.svg" alt="Python" title="Python" width="48" height="48"> <img src="./assets/solidity.svg" alt="Solidity" title="Solidity" width="48" height="48"></p>
 
-Мне важно не только реализовать техническую часть, но и понять, какую задачу решает продукт, как его компоненты взаимодействуют и насколько удобно им пользоваться.
+<sub>TypeScript · JavaScript · Node.js · Python · Solidity</sub>
 
-## 04 / Технологические направления
+**Frontend**
 
-<img src="./assets/engineering-domains.svg" alt="Solana, Ethereum, BNB Chain, AI Systems, Data &amp; Analytics, Product Engineering" width="100%">
+<p><img src="./assets/react.svg" alt="React" title="React" width="48" height="48"> <img src="./assets/nextdotjs.svg" alt="Next.js" title="Next.js" width="48" height="48"> <img src="./assets/vite.svg" alt="Vite" title="Vite" width="48" height="48"> <img src="./assets/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48"></p>
 
-## 05 / Сотрудничество
+<sub>React · Next.js · Vite · Tailwind CSS</sub>
 
-Открыт к работе в русскоязычных продуктовых и R&D-командах, проектной разработке и долгосрочному техническому сотрудничеству.
+**Backend & Data**
 
-Интересуют аналитические платформы, AI-системы, сложные интеграции, внутренние инструменты бизнеса, развитие и сопровождение цифровых продуктов.
+<p><img src="./assets/nestjs.svg" alt="NestJS" title="NestJS" width="48" height="48"> <img src="./assets/express.svg" alt="Express" title="Express" width="48" height="48"> <img src="./assets/fastapi.svg" alt="FastAPI" title="FastAPI" width="48" height="48"> <img src="./assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"> <img src="./assets/mongodb.svg" alt="MongoDB" title="MongoDB" width="48" height="48"> <img src="./assets/redis.svg" alt="Redis" title="Redis" width="48" height="48"> <img src="./assets/sqlite.svg" alt="SQLite" title="SQLite" width="48" height="48"> <img src="./assets/supabase.svg" alt="Supabase" title="Supabase" width="48" height="48"></p>
+
+<sub>NestJS · Express · FastAPI · PostgreSQL · MongoDB · Redis · SQLite · Supabase</sub>
+
+**Blockchain & Web3**
+
+<p><img src="./assets/solana.svg" alt="Solana" title="Solana" width="48" height="48"> <img src="./assets/ethereum.svg" alt="Ethereum" title="Ethereum" width="48" height="48"> <img src="./assets/bnbchain.svg" alt="BNB Chain" title="BNB Chain" width="48" height="48"> <img src="./assets/ethers.svg" alt="Ethers.js" title="Ethers.js" width="48" height="48"></p>
+
+<sub>Solana · Ethereum · BNB Chain · Ethers.js · Anchor · Solana Web3.js</sub>
+
+**AI & Integrations**
+
+<p><img src="./assets/openai.svg" alt="OpenAI API" title="OpenAI API" width="48" height="48"> <img src="./assets/anthropic.svg" alt="Anthropic API" title="Anthropic API" width="48" height="48"> <img src="./assets/langchain.svg" alt="LangChain" title="LangChain" width="48" height="48"> <img src="./assets/langgraph.svg" alt="LangGraph" title="LangGraph" width="48" height="48"> <img src="./assets/mcp.svg" alt="MCP" title="MCP" width="48" height="48"> <img src="./assets/n8n.svg" alt="n8n" title="n8n" width="48" height="48"></p>
+
+<sub>OpenAI API · Anthropic API · LangChain · LangGraph · n8n · MCP · gRPC · WebSocket</sub>
+
+**DevOps & Infrastructure**
+
+<p><img src="./assets/linux.svg" alt="Linux" title="Linux" width="48" height="48"> <img src="./assets/ubuntu.svg" alt="Ubuntu" title="Ubuntu" width="48" height="48"> <img src="./assets/docker.svg" alt="Docker" title="Docker" width="48" height="48"> <img src="./assets/git.svg" alt="Git" title="Git" width="48" height="48"> <img src="./assets/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="48" height="48"> <img src="./assets/forgejo.svg" alt="Forgejo" title="Forgejo" width="48" height="48"> <img src="./assets/gitea.svg" alt="Gitea" title="Gitea" width="48" height="48"></p>
+
+<sub>Linux · Ubuntu · Docker · Git · Cloudflare · Forgejo · Gitea · Docker Compose · SSH · CI/CD · VPS</sub>
+
+**Product Design**
+
+<p><img src="./assets/figma.svg" alt="Figma" title="Figma" width="48" height="48"> <img src="./assets/blender.svg" alt="Blender" title="Blender" width="48" height="48"></p>
+
+<sub>Figma · Blender · Adobe Photoshop</sub>
+
+## 05 | Инфраструктура и сопровождение
+
+Самостоятельно разворачиваю и сопровождаю собственные приложения на VPS. Работаю с Linux, Docker и Docker Compose, SSH, Cloudflare, приватными Git-сервисами Forgejo / Gitea и CI/CD. Настраиваю окружения, обновляю сервисы и оптимизирую их работу.
+
+**Исследование → архитектура → реализация → интерфейс → проверка → деплой → сопровождение.**
+
+## 06 | Сотрудничество
+
+Открыт к работе в продуктовых и R&D-командах, проектной разработке и долгосрочному технологическому сотрудничеству, в том числе с международными командами.
+
+Интересны сложные инженерные задачи, создание новых продуктов, развитие существующих систем и исследование перспективных технологий. Готов работать над продуктами в различных отраслях.
 
 **Remote · Full-time · Contract**
 
