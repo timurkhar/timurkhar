@@ -94,6 +94,12 @@
 
 **Remote · Full-time · Contract**
 
+**Контакты**
+
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/timur_khar) [@timur_khar](https://t.me/timur_khar)
+
+[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:timurharaga@gmail.com) [timurharaga@gmail.com](mailto:timurharaga@gmail.com)
+
 ---
 
 <sub>Самостоятельная продуктовая разработка с 2020 года.</sub>
