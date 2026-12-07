@@ -19,17 +19,19 @@
 | **Product Engineering** | Full-stack веб-приложения, API, MVP, SaaS, автоматизация, UI/UX |
 | **DevOps & Infrastructure** | VPS, Linux, контейнеризация, CI/CD, приватные Git-сервисы, развёртывание и оптимизация приложений |
 
-## 03 | Избранные разработки
+## 03 | Проекты
 
-| # | Проект | Инженерный фокус |
-| :--- | :--- | :--- |
-| 01 | **Solana Data Intelligence** | Транзакционные данные, парсинг, обработка событий, аналитика |
-| 02 | **Solana Algorithmic Trading Systems** | Алгоритмические торговые боты и автоматизация операций |
-| 03 | **Solana Token Launch Platform** | Платформы для запуска токенов, лаунчпады (launchpads) |
-| 04 | **AI Agent & Memory Architecture** | ИИ-агенты, графы памяти и контекст |
-| 05 | **Social Intelligence** | Сбор и анализ данных социальных сетей, интеграции |
-| 06 | **Generative AI Studio** | SaaS для генерации изображений и видео, продуктовый интерфейс |
-| 07 | **Smart Contract & Web3 Engineering** | Ethereum, BNB Smart Chain, смарт-контракты, NFT и utility-продукты |
+### [DALPHA — Where Alpha?](https://github.com/timurkhar/DALPHA)
+
+Исследовательская платформа для крипторынка, объединяющая данные социальных сетей, ончейн-наблюдения, графовую и векторную память, интеллектуальную аналитику.
+
+**Инженерный фокус:** обработка событий, идентификация сущностей, происхождение данных, временные срезы доказательств, контекстная память, LLM-оценки и потоковые обновления интерфейса через SSE.
+
+**Стек:** Python · FastAPI · PostgreSQL · FalkorDB · pgvector · TypeScript · Next.js · SSE · Docker Compose
+
+[Репозиторий проекта](https://github.com/timurkhar/DALPHA) · [Архитектура ядра](https://github.com/timurkhar/DALPHA/blob/main/docs/engine-architecture.md) · [Исполняемые примеры Brain](https://github.com/timurkhar/DALPHA/blob/main/engine/README.md)
+
+В репозитории представлены архитектурные схемы, исходники отдельных модулей, исполняемые примеры и локальная демоверсия интерфейса на синтетических данных.
 
 ## 04 | Технологический стек
 
@@ -51,7 +53,7 @@
 
 <p><img src="./assets/nestjs.svg" alt="NestJS" title="NestJS" width="48" height="48"> <img src="./assets/express.svg" alt="Express" title="Express" width="48" height="48"> <img src="./assets/fastapi.svg" alt="FastAPI" title="FastAPI" width="48" height="48"> <img src="./assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"> <img src="./assets/mongodb.svg" alt="MongoDB" title="MongoDB" width="48" height="48"> <img src="./assets/redis.svg" alt="Redis" title="Redis" width="48" height="48"> <img src="./assets/sqlite.svg" alt="SQLite" title="SQLite" width="48" height="48"> <img src="./assets/supabase.svg" alt="Supabase" title="Supabase" width="48" height="48"></p>
 
-<sub>NestJS · Express · FastAPI · PostgreSQL · MongoDB · Redis · SQLite · Supabase</sub>
+<sub>NestJS · Express · FastAPI · PostgreSQL · MongoDB · Redis · SQLite · Supabase · FalkorDB · pgvector</sub>
 
 **Blockchain & Web3**
 
@@ -63,7 +65,7 @@
 
 <p><img src="./assets/openai.svg" alt="OpenAI API" title="OpenAI API" width="48" height="48"> <img src="./assets/anthropic.svg" alt="Anthropic API" title="Anthropic API" width="48" height="48"> <img src="./assets/langchain.svg" alt="LangChain" title="LangChain" width="48" height="48"> <img src="./assets/langgraph.svg" alt="LangGraph" title="LangGraph" width="48" height="48"> <img src="./assets/mcp.svg" alt="MCP" title="MCP" width="48" height="48"> <img src="./assets/n8n.svg" alt="n8n" title="n8n" width="48" height="48"></p>
 
-<sub>OpenAI API · Anthropic API · LangChain · LangGraph · n8n · MCP · gRPC · WebSocket</sub>
+<sub>OpenAI API · Anthropic API · LangChain · LangGraph · n8n · MCP · gRPC · WebSocket · SSE</sub>
 
 **DevOps & Infrastructure**
 
